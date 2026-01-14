@@ -1,0 +1,946 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		049CFB022F12842F00ED15C5 /* Combine.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 049CFB012F12842F00ED15C5 /* Combine.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		04AF5C572F153ED300069418 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 04BE0D432F12381700899BF3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 04AF5C492F153ED100069418;
+			remoteInfo = "Geek Bar Pro";
+		};
+		04AF5C612F153ED300069418 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 04BE0D432F12381700899BF3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 04AF5C492F153ED100069418;
+			remoteInfo = "Geek Bar Pro";
+		};
+		04BE0D592F12381900899BF3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 04BE0D432F12381700899BF3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 04BE0D4A2F12381700899BF3;
+			remoteInfo = "Touch Bar Pro";
+		};
+		04BE0D632F12381900899BF3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 04BE0D432F12381700899BF3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 04BE0D4A2F12381700899BF3;
+			remoteInfo = "Touch Bar Pro";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		049CFB012F12842F00ED15C5 /* Combine.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Combine.framework; path = System/Library/Frameworks/Combine.framework; sourceTree = SDKROOT; };
+		04AF5C4A2F153ED100069418 /* Geek Bar Pro.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Geek Bar Pro.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		04AF5C562F153ED300069418 /* Geek Bar ProTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Geek Bar ProTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		04AF5C602F153ED300069418 /* Geek Bar ProUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Geek Bar ProUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		04BE0D4B2F12381700899BF3 /* Touch Bar Pro.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Touch Bar Pro.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		04BE0D582F12381900899BF3 /* Touch Bar ProTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Touch Bar ProTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		04BE0D622F12381900899BF3 /* Touch Bar ProUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Touch Bar ProUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		04BE0D4D2F12381700899BF3 /* Touch Bar Pro */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Touch Bar Pro";
+			sourceTree = "<group>";
+		};
+		04BE0D5B2F12381900899BF3 /* Touch Bar ProTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Touch Bar ProTests";
+			sourceTree = "<group>";
+		};
+		04BE0D652F12381900899BF3 /* Touch Bar ProUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Touch Bar ProUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		04AF5C472F153ED100069418 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		04AF5C532F153ED300069418 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		04AF5C5D2F153ED300069418 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		04BE0D482F12381700899BF3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				049CFB022F12842F00ED15C5 /* Combine.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		04BE0D552F12381900899BF3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		04BE0D5F2F12381900899BF3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		049CFB002F12842F00ED15C5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				049CFB012F12842F00ED15C5 /* Combine.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		04BE0D422F12381700899BF3 = {
+			isa = PBXGroup;
+			children = (
+				04BE0D4D2F12381700899BF3 /* Touch Bar Pro */,
+				04BE0D5B2F12381900899BF3 /* Touch Bar ProTests */,
+				04BE0D652F12381900899BF3 /* Touch Bar ProUITests */,
+				049CFB002F12842F00ED15C5 /* Frameworks */,
+				04BE0D4C2F12381700899BF3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		04BE0D4C2F12381700899BF3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				04BE0D4B2F12381700899BF3 /* Touch Bar Pro.app */,
+				04BE0D582F12381900899BF3 /* Touch Bar ProTests.xctest */,
+				04BE0D622F12381900899BF3 /* Touch Bar ProUITests.xctest */,
+				04AF5C4A2F153ED100069418 /* Geek Bar Pro.app */,
+				04AF5C562F153ED300069418 /* Geek Bar ProTests.xctest */,
+				04AF5C602F153ED300069418 /* Geek Bar ProUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		04AF5C492F153ED100069418 /* Geek Bar Pro */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 04AF5C6E2F153ED300069418 /* Build configuration list for PBXNativeTarget "Geek Bar Pro" */;
+			buildPhases = (
+				04AF5C462F153ED100069418 /* Sources */,
+				04AF5C472F153ED100069418 /* Frameworks */,
+				04AF5C482F153ED100069418 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Geek Bar Pro";
+			packageProductDependencies = (
+			);
+			productName = "Geek Bar Pro";
+			productReference = 04AF5C4A2F153ED100069418 /* Geek Bar Pro.app */;
+			productType = "com.apple.product-type.application";
+		};
+		04AF5C552F153ED300069418 /* Geek Bar ProTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 04AF5C6F2F153ED300069418 /* Build configuration list for PBXNativeTarget "Geek Bar ProTests" */;
+			buildPhases = (
+				04AF5C522F153ED300069418 /* Sources */,
+				04AF5C532F153ED300069418 /* Frameworks */,
+				04AF5C542F153ED300069418 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				04AF5C582F153ED300069418 /* PBXTargetDependency */,
+			);
+			name = "Geek Bar ProTests";
+			packageProductDependencies = (
+			);
+			productName = "Geek Bar ProTests";
+			productReference = 04AF5C562F153ED300069418 /* Geek Bar ProTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		04AF5C5F2F153ED300069418 /* Geek Bar ProUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 04AF5C702F153ED300069418 /* Build configuration list for PBXNativeTarget "Geek Bar ProUITests" */;
+			buildPhases = (
+				04AF5C5C2F153ED300069418 /* Sources */,
+				04AF5C5D2F153ED300069418 /* Frameworks */,
+				04AF5C5E2F153ED300069418 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				04AF5C622F153ED300069418 /* PBXTargetDependency */,
+			);
+			name = "Geek Bar ProUITests";
+			packageProductDependencies = (
+			);
+			productName = "Geek Bar ProUITests";
+			productReference = 04AF5C602F153ED300069418 /* Geek Bar ProUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		04BE0D4A2F12381700899BF3 /* Touch Bar Pro */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 04BE0D6C2F12381900899BF3 /* Build configuration list for PBXNativeTarget "Touch Bar Pro" */;
+			buildPhases = (
+				04BE0D472F12381700899BF3 /* Sources */,
+				04BE0D482F12381700899BF3 /* Frameworks */,
+				04BE0D492F12381700899BF3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				04BE0D4D2F12381700899BF3 /* Touch Bar Pro */,
+			);
+			name = "Touch Bar Pro";
+			packageProductDependencies = (
+			);
+			productName = "Touch Bar Pro";
+			productReference = 04BE0D4B2F12381700899BF3 /* Touch Bar Pro.app */;
+			productType = "com.apple.product-type.application";
+		};
+		04BE0D572F12381900899BF3 /* Touch Bar ProTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 04BE0D6F2F12381900899BF3 /* Build configuration list for PBXNativeTarget "Touch Bar ProTests" */;
+			buildPhases = (
+				04BE0D542F12381900899BF3 /* Sources */,
+				04BE0D552F12381900899BF3 /* Frameworks */,
+				04BE0D562F12381900899BF3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				04BE0D5A2F12381900899BF3 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				04BE0D5B2F12381900899BF3 /* Touch Bar ProTests */,
+			);
+			name = "Touch Bar ProTests";
+			packageProductDependencies = (
+			);
+			productName = "Touch Bar ProTests";
+			productReference = 04BE0D582F12381900899BF3 /* Touch Bar ProTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		04BE0D612F12381900899BF3 /* Touch Bar ProUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 04BE0D722F12381900899BF3 /* Build configuration list for PBXNativeTarget "Touch Bar ProUITests" */;
+			buildPhases = (
+				04BE0D5E2F12381900899BF3 /* Sources */,
+				04BE0D5F2F12381900899BF3 /* Frameworks */,
+				04BE0D602F12381900899BF3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				04BE0D642F12381900899BF3 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				04BE0D652F12381900899BF3 /* Touch Bar ProUITests */,
+			);
+			name = "Touch Bar ProUITests";
+			packageProductDependencies = (
+			);
+			productName = "Touch Bar ProUITests";
+			productReference = 04BE0D622F12381900899BF3 /* Touch Bar ProUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		04BE0D432F12381700899BF3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2610;
+				LastUpgradeCheck = 2610;
+				TargetAttributes = {
+					04AF5C492F153ED100069418 = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+					04AF5C552F153ED300069418 = {
+						CreatedOnToolsVersion = 26.1.1;
+						TestTargetID = 04AF5C492F153ED100069418;
+					};
+					04AF5C5F2F153ED300069418 = {
+						CreatedOnToolsVersion = 26.1.1;
+						TestTargetID = 04AF5C492F153ED100069418;
+					};
+					04BE0D4A2F12381700899BF3 = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+					04BE0D572F12381900899BF3 = {
+						CreatedOnToolsVersion = 26.1.1;
+						TestTargetID = 04BE0D4A2F12381700899BF3;
+					};
+					04BE0D612F12381900899BF3 = {
+						CreatedOnToolsVersion = 26.1.1;
+						TestTargetID = 04BE0D4A2F12381700899BF3;
+					};
+				};
+			};
+			buildConfigurationList = 04BE0D462F12381700899BF3 /* Build configuration list for PBXProject "Touch Bar Pro" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 04BE0D422F12381700899BF3;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 04BE0D4C2F12381700899BF3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				04BE0D4A2F12381700899BF3 /* Touch Bar Pro */,
+				04BE0D572F12381900899BF3 /* Touch Bar ProTests */,
+				04BE0D612F12381900899BF3 /* Touch Bar ProUITests */,
+				04AF5C492F153ED100069418 /* Geek Bar Pro */,
+				04AF5C552F153ED300069418 /* Geek Bar ProTests */,
+				04AF5C5F2F153ED300069418 /* Geek Bar ProUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		04AF5C482F153ED100069418 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		04AF5C542F153ED300069418 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		04AF5C5E2F153ED300069418 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		04BE0D492F12381700899BF3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		04BE0D562F12381900899BF3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		04BE0D602F12381900899BF3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		04AF5C462F153ED100069418 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		04AF5C522F153ED300069418 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		04AF5C5C2F153ED300069418 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		04BE0D472F12381700899BF3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		04BE0D542F12381900899BF3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		04BE0D5E2F12381900899BF3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		04AF5C582F153ED300069418 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 04AF5C492F153ED100069418 /* Geek Bar Pro */;
+			targetProxy = 04AF5C572F153ED300069418 /* PBXContainerItemProxy */;
+		};
+		04AF5C622F153ED300069418 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 04AF5C492F153ED100069418 /* Geek Bar Pro */;
+			targetProxy = 04AF5C612F153ED300069418 /* PBXContainerItemProxy */;
+		};
+		04BE0D5A2F12381900899BF3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 04BE0D4A2F12381700899BF3 /* Touch Bar Pro */;
+			targetProxy = 04BE0D592F12381900899BF3 /* PBXContainerItemProxy */;
+		};
+		04BE0D642F12381900899BF3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 04BE0D4A2F12381700899BF3 /* Touch Bar Pro */;
+			targetProxy = 04BE0D632F12381900899BF3 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		04AF5C682F153ED300069418 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "panjunjie.Geek-Bar-Pro";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		04AF5C692F153ED300069418 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "panjunjie.Geek-Bar-Pro";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		04AF5C6A2F153ED300069418 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "panjunjie.Geek-Bar-ProTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Geek Bar Pro.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Geek Bar Pro";
+			};
+			name = Debug;
+		};
+		04AF5C6B2F153ED300069418 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "panjunjie.Geek-Bar-ProTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Geek Bar Pro.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Geek Bar Pro";
+			};
+			name = Release;
+		};
+		04AF5C6C2F153ED300069418 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "panjunjie.Geek-Bar-ProUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "Geek Bar Pro";
+			};
+			name = Debug;
+		};
+		04AF5C6D2F153ED300069418 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "panjunjie.Geek-Bar-ProUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "Geek Bar Pro";
+			};
+			name = Release;
+		};
+		04BE0D6A2F12381900899BF3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		04BE0D6B2F12381900899BF3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		04BE0D6D2F12381900899BF3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Touch-Bar-Pro-Info.plist";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "$需要访问蓝牙以显示和管理系统蓝牙连接状态";
+				INFOPLIST_KEY_NSBluetoothPeripheralUsageDescription = "$需要作为蓝牙外设与其他设备通信";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "$用于网络状态监控";
+				INFOPLIST_KEY_NSNetworkVolumesUsageDescription = "$触控条需要访问网络信息以显示Wi-Fi和有线网络连接状态";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "panjunjie.Touch-Bar-Pro";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		04BE0D6E2F12381900899BF3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Touch-Bar-Pro-Info.plist";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "$需要访问蓝牙以显示和管理系统蓝牙连接状态";
+				INFOPLIST_KEY_NSBluetoothPeripheralUsageDescription = "$需要作为蓝牙外设与其他设备通信";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "$用于网络状态监控";
+				INFOPLIST_KEY_NSNetworkVolumesUsageDescription = "$触控条需要访问网络信息以显示Wi-Fi和有线网络连接状态";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "panjunjie.Touch-Bar-Pro";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		04BE0D702F12381900899BF3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "panjunjie.Touch-Bar-ProTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Touch Bar Pro.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Touch Bar Pro";
+			};
+			name = Debug;
+		};
+		04BE0D712F12381900899BF3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "panjunjie.Touch-Bar-ProTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Touch Bar Pro.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Touch Bar Pro";
+			};
+			name = Release;
+		};
+		04BE0D732F12381900899BF3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "panjunjie.Touch-Bar-ProUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "Touch Bar Pro";
+			};
+			name = Debug;
+		};
+		04BE0D742F12381900899BF3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "panjunjie.Touch-Bar-ProUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "Touch Bar Pro";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		04AF5C6E2F153ED300069418 /* Build configuration list for PBXNativeTarget "Geek Bar Pro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				04AF5C682F153ED300069418 /* Debug */,
+				04AF5C692F153ED300069418 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		04AF5C6F2F153ED300069418 /* Build configuration list for PBXNativeTarget "Geek Bar ProTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				04AF5C6A2F153ED300069418 /* Debug */,
+				04AF5C6B2F153ED300069418 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		04AF5C702F153ED300069418 /* Build configuration list for PBXNativeTarget "Geek Bar ProUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				04AF5C6C2F153ED300069418 /* Debug */,
+				04AF5C6D2F153ED300069418 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		04BE0D462F12381700899BF3 /* Build configuration list for PBXProject "Touch Bar Pro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				04BE0D6A2F12381900899BF3 /* Debug */,
+				04BE0D6B2F12381900899BF3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		04BE0D6C2F12381900899BF3 /* Build configuration list for PBXNativeTarget "Touch Bar Pro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				04BE0D6D2F12381900899BF3 /* Debug */,
+				04BE0D6E2F12381900899BF3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		04BE0D6F2F12381900899BF3 /* Build configuration list for PBXNativeTarget "Touch Bar ProTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				04BE0D702F12381900899BF3 /* Debug */,
+				04BE0D712F12381900899BF3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		04BE0D722F12381900899BF3 /* Build configuration list for PBXNativeTarget "Touch Bar ProUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				04BE0D732F12381900899BF3 /* Debug */,
+				04BE0D742F12381900899BF3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 04BE0D432F12381700899BF3 /* Project object */;
+}
